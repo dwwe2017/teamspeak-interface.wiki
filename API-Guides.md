@@ -1,6 +1,6 @@
 ### Sample application for creating and testing a connection via API interface to the Teamspeak interface.
 ```php
-// Include class curl / curl
+// Include class curl / curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
 
 // Instantiate class
@@ -50,7 +50,7 @@ else
 
 ### Sample application for for the creation of a new TSI user via API interface
 ```php
-// Include class curl/curl
+// Include class curl/curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
 
 // Instantiate class
@@ -127,7 +127,7 @@ else
 
 ### Sample application for creating a virtual server via API interface
 ```php
-// Include class curl/curl
+// Include class curl/curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
 
 // Instantiate class
@@ -196,7 +196,7 @@ else
 
 ### Sample application for retrieving a pre-made HTML code for embedding a Teamspeak 3 viewer
 ```php
-// Include class curl / curl
+// Include class curl / curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
 
 // Instantiate class

@@ -1,4 +1,4 @@
-### Creating and testing a connection via API interface to the Teamspeak interface.
+### Establish and test the API connection
 ```php
 // Include class curl / curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
@@ -48,7 +48,7 @@ else
 }
 ```
 
-### Creation of a new TSI user via API interface
+### Add a new TSI user
 ```php
 // Include class curl/curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
@@ -125,7 +125,7 @@ else
 }
 ```
 
-### Create a virtual server via API interface
+### Create a new virtual voice server
 ```php
 // Include class curl/curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";
@@ -194,7 +194,7 @@ else
 }
 ```
 
-### Retrieving a pre-made HTML code for embedding a Teamspeak 3 viewer
+### Obtaining a pre-made HTML code to embed a Teamspeak 3 viewer
 ```php
 // Include class curl / curl (composer require curl/curl)
 require_once "curl/src/Curl/Curl.php";

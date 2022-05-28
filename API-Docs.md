@@ -8,7 +8,7 @@ Response: string JSON { "valid": true, "response": "access granted" }
 Error: string JSON { "valid": false, "error": "MESSAGE" }
 ```
 
-### Version Info (versionsGet)
+### Version number (versionsGet)
 *Supported from version 1.0.14 of the extension API interface*
 ```php
 Request URL: "../index.php?controller=api&action=versionsGet"

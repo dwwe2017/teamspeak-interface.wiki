@@ -4,8 +4,7 @@
 
 ![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Installation%20-%20Step%20by%20step/TSI%20-%20Installation.png)
 
-* If you want to use a MySQL database for operation, then create it in parallel and note the access data for the following installation process. Alternatively, you can also use the native SQLite database, but this is not suitable for every application. Here is a little decision-making aid for you:
-
+If you want to use a MySQL database for operation, then create it in parallel and note the access data for the following installation process. Alternatively, you can also use the native SQLite database, but this is not suitable for every application. Here is a little decision-making aid for you:
 
 #### There are certain times when SQLite can be more effective than the alternative. Here some examples:
 * Smaller projects that don't require a lot of scalability

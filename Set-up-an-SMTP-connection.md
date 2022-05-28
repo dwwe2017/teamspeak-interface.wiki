@@ -3,6 +3,7 @@ From version 1.2.0.23 it is possible to set up your own SMTP server for sending 
 1. Go to the "config/" directory and open the "default-config.php" file
 2. Now add the following fields to the array of variables "$applicationOptions":
 
+#### config/default-config.php
 ```php
 ...,
 'smtp' => [

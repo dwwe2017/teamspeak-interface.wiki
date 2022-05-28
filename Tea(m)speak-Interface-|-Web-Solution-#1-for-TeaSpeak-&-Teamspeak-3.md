@@ -1,6 +1,6 @@
 **More than just a simple web interface for TeaSpeak and TeamSpeak 3 servers ...**
 
-Convince yourself of probably the most comprehensive web solution for the management of your voice server and test the TSI in the latest version now for 30 days completely free of charge and without obligation.
+Convince yourself of probably the most comprehensive web solution for the management of your voice server and test the TSI in the [latest](https://github.com/dwwe2017/teamspeak-interface/releases) version now for 30 days completely free of charge and without obligation.
 
 **Features and Description (Main System)**
 

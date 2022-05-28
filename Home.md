@@ -1,4 +1,4 @@
-# Tea(m)speak Interface | Web Solution #1 for TeaSpeak & Teamspeak 3
+# TSI - Tea(m)speak Interface | Web Solution #1 for TeaSpeak & Teamspeak 3
 **More than just a simple web interface for TeaSpeak and TeamSpeak 3 servers ...**
 
 Convince yourself of probably the most comprehensive web solution for the management of your voice server and test the TSI in the [latest](https://github.com/dwwe2017/teamspeak-interface/releases) version now for 30 days completely free of charge and without obligation.

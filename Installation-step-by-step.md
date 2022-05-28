@@ -20,4 +20,4 @@ If you want to use a MySQL database for operation, then create it in parallel an
 
 ![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Installation%20-%20Step%20by%20step/TSI%20-%20Installation%20-%20DB.png)
 
-You might also be interested in: "[Configuration of file and directory permissions"](https://dwwe.de/article/43-configuration-of-file-and-directory-permissions/)
+You might also be interested in: [Correct file and directory permissions](https://github.com/dwwe2017/teamspeak-interface/wiki/Correct-file-and-directory-permissions)

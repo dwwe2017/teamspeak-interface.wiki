@@ -6,7 +6,7 @@ From version 1.2.0.23 it is possible to set up your own SMTP server for sending 
 ```php
 ...,
 'smtp' => [
-    'host' => 'mein.smtp.host',
+    'host' => 'my.smtp.host',
     'smtpAuth' => false, // or true if SMTP authentication is to take place
     'username' => 'User',
     'password' => 'Geheim',

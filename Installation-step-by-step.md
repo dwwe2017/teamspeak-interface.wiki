@@ -6,13 +6,13 @@
 
 If you want to use a MySQL database for operation, then create it in parallel and note the access data for the following installation process. Alternatively, you can also use the native SQLite database, but this is not suitable for every application. Here is a little decision-making aid for you:
 
-#### There are certain times when SQLite can be more effective than the alternative. Here some examples:
+**There are certain times when SQLite can be more effective than the alternative. Here some examples:**
 * Smaller projects that don't require a lot of scalability
 * The multiple user access is very low
 * If you have to read and write directly from the hard drive because there is no other option
 * Development and / or testing environment
 
-#### Here are some scenarios in which MySQL is recommended:
+**Here are some scenarios in which MySQL is recommended:**
 * A high level of multi-user access can be expected
 * The application requires a larger database
 * The project requires more scalability

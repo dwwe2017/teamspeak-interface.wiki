@@ -2,7 +2,7 @@ More than just a simple web interface for TeaSpeak and TeamSpeak 3 servers ...
 
 Convince yourself of probably the most comprehensive web solution for the management of your voice server and test the TSI in the latest version now for 30 days completely free of charge and without obligation.
 
-### Features and Description (Main System)
+**Features and Description (Main System)**
 
 The Teamspeak interface is the ideal solution for anyone who wants to have their TeaSpeak or Teamspeak 3 server under control via the web. Whether for personal use, for example, to grant limited access to members of the Guild or as a professional hoster to provide the customer with an exclusive service, the TSI is designed and suitable for all areas. The licensing system is also based on the factor of value in terms of pricing in order to make it affordable for every user type.
 

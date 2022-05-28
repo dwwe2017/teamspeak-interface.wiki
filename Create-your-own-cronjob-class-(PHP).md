@@ -63,7 +63,7 @@ As soon as you have completed all fields, click on the "Save" button at the bott
 ### EXCURSUS
 The methods of a cronjob class have so far been divided into two types, the simple cron jobs, which only need one parameter as in the above mentioned. Example and the extended cronjobs, which in addition to the time information also the node of Teamspeak 3 instances is passed. Here again in detail:
 
-#### Simple cronjob method
+**Simple cronjob method**
 ```php
     /**
      * @param CronExpression $factory
@@ -78,7 +78,7 @@ The methods of a cronjob class have so far been divided into two types, the simp
     }
 ```
 
-#### Advanced cronjob method
+**Advanced cronjob method**
 ```php
     /**
      * @param CronExpression $factory //=> Siehe o. g. Beispiel

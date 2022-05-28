@@ -1,5 +1,5 @@
 
-* Load the current archive of the TSI Main System from the download area into the desired directory on your web space and unzip it
+* Download the desired archive from the [release](https://github.com/dwwe2017/teamspeak-interface/releases) area into the desired directory on your web space and unpack it or [clone](https://github.com/dwwe2017/teamspeak-interface/tree/latest) the desired version on your web space
 * Open the directory in which the files were extracted in the browser and follow the installation instructions
 
 ![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Installation%20-%20Step%20by%20step/TSI%20-%20Installation.png)

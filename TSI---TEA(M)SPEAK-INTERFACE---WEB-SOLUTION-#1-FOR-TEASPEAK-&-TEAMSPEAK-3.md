@@ -87,3 +87,57 @@ _Please note that the scope of all functions is too large to list below, which i
 
 ![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20API%20Interface%20(Extension).png)
 
+### Extension / Simple Bot
+
+* Among other things, this module allows you to set various rules and enforce them fully automatically, such as moving inactive clients to a specific channel (Auto-AFK).
+* Also useful are the possibilities with regard to sanctions, so clients who use an undesired nickname, for example, be prompted to change it and be banned if ignored by the voice server.
+* In addition to the features already mentioned, the Simple Bot also offers the option to freeze clients in the current channel, put them on hold for a certain period of time, or decide whether the voice server can be entered at all based on the client version or a MyTeamspeak ID.
+The protection of server or channel groups, as well as the use of various command line parameters via a client program are other features that can be realized with this extension.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Simple%20bots.png)
+
+### Extension / Channelgroups
+
+* Basically, the module provides all the functions needed to properly manage the channel groups of a virtual voice server. A handy overview page with an integrated search function in real time, as already presented for the server list, is also part of this to bring order to chaos and especially useful when many groups exist.
+* Click on the desired group to access the respective authorization menu, in order to be able to add, modify, set or remove a group icon from there. All permissions of the instance are supported, which can be imported and updated manually at any time.
+* In addition to the possibility of mass allocation / processing of multiple groups at the same time, of course, new channel groups can be created and copied.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Channelgroups.png)
+
+### Extension / Clients & Permissions
+
+* Unlike you may be used to, it is easily possible to give a variety of instance permissions to individual clients of the voice server as well.
+* Here, too, all clients stored in the database are listed in advance, clearly listed and including a practical search function.
+* Among other things, the option to edit a client directly from the list is particularly useful (see screenshot), so it is possible to assign server and channel groups without having to switch to the respective voice server interface. It is also possible to send and receive text messages (chat).
+* The execution of actions, such as As the deletion from the database, on several clients at the same time is of course also possible with this module.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Clients%20%26%20Permissions.png)
+
+### Extension / Filetransfer
+
+* First and foremost, this module provides you with an instrument that allows you to manage files the way you normally are used to.
+* As shown in the screenshot, the channels of the respective voice server are displayed as folders on the right side. With one click you get in the right window a list of the files of the respective channel.
+* The files can easily be deleted or downloaded via a context menu (right mouse button).
+* Screenshots or different image files can be easily opened with just one click as a preview without having to download them to the PC.
+* Moving files is easy via drag & drop and the upload function allows uploading multiple files at the same time.
+* Furthermore, this module allows you to remove, add and download individual, multiple or all icons of the respective voice server.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Files%20and%20Icon%20management.png)
+
+### Extension / Reseller management
+
+* Reseller Management is an extension reserved for commercial licenses. This module is particularly suitable for hosting companies who want to give their customers the opportunity to manage entire instances completely self-sufficient.
+* Resellers are special user accounts that in turn allow other users to access one or more voice servers of their assigned instance.
+* In the area of resources, the number of maximum creatable / manageable voice servers and slots per voice server and additional users can be limited.
+* In addition to the fixed allocation of instances, resellers can be given the opportunity to manage their own / private instances.
+* If necessary, resellers can be granted access to the functions of the API interface, and much more.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Reseller%20management.png)
+
+### Extension / Servergroups
+
+* Analogous to the extension for the management of channel groups, this module also has the functions already described in the previous description, with reference to the server groups of a virtual voice server.
+* In addition to previous descriptions, it should be mentioned that, among other things, it is possible to list all assigned clients of a specific group and perform so-called mass processing / assignments. For example, it is possible to assign selected groups at the same time to several clients at the same time, which can save a great deal of time with large structures.
+* Furthermore, you can also start processing from the menu of the assigned clients or send and receive text messages (chat) without having to change to the interface of the virtual voice server.
+
+![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/description/TSI%20-%20Servergroups.png)

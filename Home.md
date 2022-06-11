@@ -6,7 +6,7 @@
 Convince yourself of probably the most comprehensive web solution for the management of your voice server and test the TSI in the [latest released version](https://github.com/dwwe2017/teamspeak-interface/releases) now for 30 days completely free of charge and without obligation.
 
 ### Are you looking for a license?
-From a monthly [sponsorship](https://github.com/sponsors/dwwe2017) of only $ 5 you not only support me in my work, you also receive a license key for commercial or private use.
+From a monthly [sponsorship](https://github.com/sponsors/dwwe2017) of only $ 5 you receive a license key for commercial or private use.
 
 **Features and Description (Main System)**
 

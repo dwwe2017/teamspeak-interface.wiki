@@ -15,4 +15,4 @@ As of version 1.2.0.13 of the Simple Bots extension, it is possible to deactivat
 
 The whole thing should look something like this:
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Disable%20DDOS%20and%20server%20load%20detection%20in%20Simple%20Bots%20module/disable%20warn%20messages%20simple%20bot.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Disable%20DDOS%20and%20server%20load%20detection%20in%20Simple%20Bots%20module/disable%20warn%20messages%20simple%20bot.png)

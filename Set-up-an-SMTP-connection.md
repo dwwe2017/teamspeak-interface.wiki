@@ -28,6 +28,6 @@ The whole thing should look something like this, of course with the correspondin
 3. Save your changes and log in to the TSI as Super Administrator
 4. Change to the system settings menu and click on the "SMTP Settings" tab
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Set%20up%20an%20SMTP%20connection/smtp-example2.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Set%20up%20an%20SMTP%20connection/smtp-example2.png)
 
 5. Here you can test your settings and refine them.

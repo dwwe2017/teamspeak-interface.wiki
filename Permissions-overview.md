@@ -107,12 +107,12 @@ The integrated user account management allows you to assign or deny the followin
 
 The permissions under the "Virtual Server Permissions" tab represent the individual authorizations of server or channel groups and clients. By assigning these rights, you allow the respective user of the role to create them when creating or editing clients, server groups or channel groups to use.
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Permissions%20overview/Virtual%20Server%20Permissions.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Permissions%20overview/Virtual%20Server%20Permissions.png)
 
 The permissions under the "Virtualserver Editability" tab represent the individual options for creating or editing virtual servers. If you grant individual or multiple rights, the respective user of the role can use the associated options when creating or editing assigned servers.
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Permissions%20overview/Virtualserver%20Editability.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Permissions%20overview/Virtualserver%20Editability.png)
 
 The permissions under the "Channel Editability" tab represent the individual options for creating or editing channels on assigned servers. If you grant individual or multiple rights, the respective user of the role can set the associated options when creating or editing channels on assigned servers use.
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Permissions%20overview/Channel%20Editability.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Permissions%20overview/Channel%20Editability.png)

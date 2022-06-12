@@ -4,7 +4,7 @@ As of version 1.2.0.13 of the Simple Bots extension, it is possible to deactivat
 2. Now add the following fields to the array of variables "$applicationOptions":
 
 **config/default-config.php**
-```
+```php
 ..,
 'simple_bot' => [
     'prevent_ddos' => false, 

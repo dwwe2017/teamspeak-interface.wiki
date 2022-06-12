@@ -1,6 +1,6 @@
 The following example script represents the implementation of a simple cronjob that has nothing to do but empty the log directory daily. First of all we create a new file in the directory "src/Cronjobs/" with the name "Test.php".
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Create%20your%20own%20cronjob%20class%20(PHP)/file-test.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Create%20your%20own%20cronjob%20class%20(PHP)/file-test.png)
 
 It should be noted that the file must be given the same name as the class it should later contain. In this case, the file "Test.php" also contains the class "Test". Among other things, the following example script contains declarations and accesses objects that are not explained in the source code. A list of useful features that are inherited from the parent classes and that you can use will be posted as soon as possible.
 
@@ -50,7 +50,7 @@ class Test extends CronController
 
 On the whole, that's it. Of course, this is just a relatively simple example, which is only intended to clarify how such a class is structured. To bring the Cronjob now as desired, log in as a Super Administrator in your TSI, change to the TSI settings and click on the menu item "Cronjobs". Having arrived at the cronjob administration, we now want to add the new task. Click on the button "Add Cronjob" in the upper right corner and fill in the fields as shown:
 
-![](https://github.com/dwwe2017/teamspeak-interface/blob/master/media/tutorials/Create%20your%20own%20cronjob%20class%20(PHP)/9c6e68b7-0e72-4d2b-9f0b-fca5be6c1083.png)
+![](https://github.com/dwwe2017/teamspeak-interface/blob/gh-pages/media/tutorials/Create%20your%20own%20cronjob%20class%20(PHP)/9c6e68b7-0e72-4d2b-9f0b-fca5be6c1083.png)
 
 As soon as you have completed all fields, click on the "Save" button at the bottom of the window. If you have done everything right, now appears a success message, if not says the TSI may be what it is. In addition to the well-known crontab formatting (eg * * * * * by minute), you can also use the following parameters for the "Cron time control" field:
 
